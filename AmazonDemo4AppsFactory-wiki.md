@@ -1,6 +1,6 @@
 This is a Java projet with two testcases on Amazon's web page. <br/>
-Both select the cheapest given items and put the in the shopping basket <br/>
-As before putting it into the basket, the rudimentary data was stored, <br/> 
+Both select the cheapest, given items are put the in the shopping basket <br/>
+As before the rudimentary data of the products had been stored, <br/> 
 the basket can be checked on if the selection and forwarding into the baseket <br/> 
 was been performeddone correct.
 
