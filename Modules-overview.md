@@ -17,4 +17,4 @@ Class includes all the playwright stuff (init, ...) <br/>
 Class includes all the web elements and methods for testing Amazon's result page <br/>
 <br/>
 
-([back to home](https://github.com/MM301268/AmazonDemo4AppsFactory/wiki))
+[back to home](https://github.com/MM301268/AmazonDemo4AppsFactory/wiki)
