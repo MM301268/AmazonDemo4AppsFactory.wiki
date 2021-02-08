@@ -5,7 +5,7 @@ Class includes all web elements and methods for testing Amazon's main page <br/>
 Helper class for determination of the screen/display size <br/>
 <br/>
 **3. EncryptionWorker <br/>**
-Helper class for decrypting the password stored in the TestNG-Dataprovider of AmazonMainPage <br/>
+Helper class for decrypting the password stored in the TestNG-Dataprovider ín FunctionalTest class<br/>
 <br/>
 **4. FunctionalTest <br/>**
 Main-Testing-Class includes the TestNG-Testcases <br/>
