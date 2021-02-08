@@ -16,6 +16,5 @@ Java Version >= 15.0 <br/>
 * Windows <br/>
 
 ## Table of Contents <br/>
-<br/>
 
 [Modules Overview](https://github.com/MM301268/AmazonDemo4AppsFactory/wiki/Modules-overview)
