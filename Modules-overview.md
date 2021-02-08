@@ -15,3 +15,6 @@ Class includes all the playwright stuff (init, ...) <br/>
 <br/>
 **6. SearchResultPage <br/>**
 Class includes all the web elements and methods for testing Amazon's result page <br/>
+<br/>
+
+[back to home]([Modules Overview](https://github.com/MM301268/AmazonDemo4AppsFactory/wiki/Modules-overview))
