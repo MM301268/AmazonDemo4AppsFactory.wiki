@@ -18,4 +18,5 @@ Java Version >= 15.0 <br/>
 ## Table of Contents <br/>
 
 [Encryption](https://github.com/MM301268/AmazonDemo4AppsFactory/wiki/Encryption) <br/>
-[Modules Overview](https://github.com/MM301268/AmazonDemo4AppsFactory/wiki/Modules-overview)
+[Modules Overview](https://github.com/MM301268/AmazonDemo4AppsFactory/wiki/Modules-overview) <br/>
+[Reporting](https://github.com/MM301268/AmazonDemo4AppsFactory/wiki/Reporting)
